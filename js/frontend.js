@@ -154,6 +154,7 @@
                 image.attr('src', response.product_image_url);
             }
             if (state === 'success' && response && Number(response.quantity) > 0) {
+                /* translators: %s: Quantity of this product. */
                 modal.find('.caatc-quantity').text(sprintf(__('Quantity: %s', 'cart-tools-for-woocommerce'), response.quantity));
                 modal.find('.caatc-item').removeAttr('hidden');
             }

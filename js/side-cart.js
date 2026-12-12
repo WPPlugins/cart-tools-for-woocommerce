@@ -160,6 +160,7 @@
             const label = known ? numberFormat.format(number) : '';
             badge.hidden = !known || number === 0;
             badge.textContent = label;
+            /* translators: %s: Total number of items in the cart. */
             launcher.setAttribute('aria-label', known ? sprintf(__('Open cart (%s)', 'cart-tools-for-woocommerce'), label) : __('Open cart', 'cart-tools-for-woocommerce'));
         }
         function cookieHash() {
@@ -225,19 +226,23 @@
                 if (item.stock_icon) stock.dataset.caatcStockIcon = item.stock_icon;
                 info.append(stock);
             }
+            /* translators: %s: Formatted price for one item, including the currency. */
             if (item.unit_price) info.append(el('span', 'unit', sprintf(__('%s each', 'cart-tools-for-woocommerce'), item.unit_price)));
             const lower = el('div', 'controls');
             const quantity = queued.has(item.key) ? queued.get(item.key) : Number(item.quantity);
             const removing = quantity === 0;
             if (!item.sold_individually) {
                 const group = el('div', 'qty');
+                /* translators: %s: Product name in the quantity decrease button label. */
                 const minus = button('step', sprintf(__('Decrease quantity for %s', 'cart-tools-for-woocommerce'), item.name), 'minus');
                 minus.dataset.action = 'minus';
+                /* translators: %s: Product name in the quantity increase button label. */
                 const plus = button('step', sprintf(__('Increase quantity for %s', 'cart-tools-for-woocommerce'), item.name), 'plus');
                 plus.dataset.action = 'plus';
                 const input = el('input', 'input');
                 input.dataset.action = 'quantity';
                 input.type = 'number';
+                /* translators: %s: Product name in the quantity input label. */
                 input.setAttribute('aria-label', sprintf(__('Quantity for %s', 'cart-tools-for-woocommerce'), item.name));
                 input.min = String(Math.max(0, Number(item.min) || 0));
                 if (maximum(item) !== Infinity) input.max = String(maximum(item));
@@ -250,9 +255,11 @@
                 group.append(minus, input, plus);
                 lower.append(group);
             } else {
+                /* translators: %s: Quantity of this product. */
                 lower.append(el('span', 'single', sprintf(__('Quantity: %s', 'cart-tools-for-woocommerce'), item.quantity)));
             }
             if (item.removable !== false) {
+                /* translators: %s: Product name in the remove button label. */
                 const remove = button('remove', sprintf(__('Remove %s', 'cart-tools-for-woocommerce'), item.name), 'remove');
                 remove.dataset.action = 'remove';
                 remove.disabled = removing;

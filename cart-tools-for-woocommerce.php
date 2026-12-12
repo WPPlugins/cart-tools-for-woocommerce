@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Cart Tools for WooCommerce
- * Description: Let customers add items without leaving the product page. Customize the cart popup, buttons, stock messages and side cart.
+ * Description: Add products with AJAX, customize the popup and side cart, and optimize WooCommerce performance with lazy loading and product caching.
  * Version: 2.1.5
  * Requires at least: 6.5
  * Requires PHP: 7.4
