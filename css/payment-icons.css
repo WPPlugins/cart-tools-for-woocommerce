@@ -1,0 +1,73 @@
+.caatc-payment-icons {
+    display: grid;
+    justify-items: center;
+    gap: 5px;
+    min-width: 0;
+    text-align: center;
+}
+
+.caatc-payment-icons__label {
+    color: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+:is(#caatc-side-cart, #custom_savings_popup) .caatc-payment-icons__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+:is(#caatc-side-cart, #custom_savings_popup) .caatc-payment-icons__item {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    box-sizing: border-box;
+    min-height: 27px;
+    max-width: 100%;
+    margin: 0;
+    padding: 3px 6px;
+    border: 1px solid #dcd5c5;
+    border-radius: 5px;
+    background: #fff;
+    color: #193747;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+:is(#caatc-side-cart, #custom_savings_popup) .caatc-payment-icons__item img {
+    display: block;
+    float: none;
+    width: auto;
+    max-width: 76px;
+    height: 20px;
+    margin: 0;
+    object-fit: contain;
+}
+
+:is(#caatc-side-cart, #custom_savings_popup) .caatc-payment-icons__item svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+    flex: none;
+}
+
+#custom_savings_popup .caatc-payment-icons { order: 5; margin: 8px 0; }
+#custom_savings_popup.caatc-enhanced .caatc-payment-icons { margin: 8px var(--caatc-paper-edge) 12px; }
+#caatc-side-cart .caatc-sc-payments { margin-top: 8px; }
+#caatc-side-cart .caatc-sc-foot:has(.caatc-sc-payments:not([hidden])) {
+    max-height: 52vh;
+    max-height: 52dvh;
+    overflow-y: auto;
+}

@@ -1,0 +1,200 @@
+/* The same markup is used beside the purchase controls and in the design picker. */
+.caatc-product-payments[data-design] {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+    font-family: inherit;
+}
+
+.caatc-product-payments[data-design][hidden] {
+    display: none !important;
+}
+
+.caatc-product-payments[data-design] .caatc-payment-icons {
+    --caatc-pay-stroke: #d2dae0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    width: fit-content;
+    min-width: 0;
+    max-width: 100%;
+    margin: 10px 0;
+    text-align: start;
+    font-family: inherit;
+}
+
+.caatc-product-payments[data-design] .caatc-payment-icons__list {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    white-space: normal;
+}
+
+.caatc-product-payments[data-design] .caatc-payment-icons__item {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 27px;
+    margin: 0;
+    padding: 3px 7px;
+    border: 1px solid var(--caatc-pay-stroke);
+    border-radius: 5px;
+    background: #fff;
+    color: #193747;
+    list-style: none;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 550;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.caatc-product-payments[data-design] .caatc-payment-icons__item::before {
+    content: none;
+}
+
+.caatc-product-payments[data-design] .caatc-payment-icons__item img {
+    display: block;
+    float: none;
+    width: auto;
+    height: 19px;
+    max-width: min(80px, 100%);
+    margin: 0;
+    object-fit: contain;
+}
+
+.caatc-product-payments[data-design] .caatc-payment-icons__item svg {
+    display: block;
+    flex: none;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+/* Logo-Leiste */
+.caatc-product-payments[data-design="compact"] .caatc-payment-icons {
+    padding: 9px 12px;
+    border: 1px solid #d7dfe4;
+    border-radius: 7px;
+    background: #f7f9fa;
+    color: #263d4a;
+}
+
+/* Sandkarte */
+.caatc-product-payments[data-design="sand"] .caatc-payment-icons {
+    --caatc-pay-stroke: #d5c9b1;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 7px;
+    padding: 12px 16px;
+    border: 1px solid #e2d5bb;
+    border-inline-start: 4px solid #bd9554;
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(105deg, #fbf6e9, #f6eedc);
+    color: #263b40;
+}
+
+.caatc-product-payments[data-design="sand"] .caatc-payment-icons__item {
+    padding-inline: 9px;
+    border-radius: 20px;
+    background: #fffefa;
+}
+
+/* Hafenblau */
+.caatc-product-payments[data-design="navy"] .caatc-payment-icons {
+    --caatc-pay-stroke: #f4e7cb;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 8px;
+    padding: 12px 15px;
+    border: 1px solid #153c4c;
+    border-radius: 10px;
+    background-color: #13374a;
+    background-image: radial-gradient(circle at 100% 120%, transparent 35px, #f5d29921 36px, transparent 37px 49px, #f5d29921 50px, transparent 51px), linear-gradient(120deg, #224f60, #102f40);
+    color: #fffaf0;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.caatc-product-payments[data-design="navy"] .caatc-payment-icons__list {
+    justify-content: center;
+}
+
+/* Schlichte Zeile follows the surrounding theme colours, including dark themes. */
+.caatc-product-payments[data-design="minimal"] .caatc-payment-icons {
+    gap: 4px 10px;
+    border: 0;
+    color: inherit;
+}
+
+.caatc-product-payments[data-design="minimal"] .caatc-payment-icons__list {
+    gap: 4px 10px;
+}
+
+.caatc-product-payments[data-design="minimal"] .caatc-payment-icons__item {
+    min-height: 22px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+}
+
+.caatc-product-payments[data-design="minimal"] .caatc-payment-icons__item img {
+    box-sizing: border-box;
+    height: 22px;
+    padding: 2px 3px;
+    border-radius: 3px;
+    background: #fff;
+}
+
+/* Nur kleine Icons */
+.caatc-product-payments[data-design="icons"] .caatc-payment-icons {
+    margin: 4px 0;
+}
+
+.caatc-product-payments[data-design="icons"] .caatc-payment-icons__list {
+    gap: 4px 6px;
+}
+
+.caatc-product-payments[data-design="icons"] .caatc-payment-icons__item {
+    position: relative;
+    min-height: 0;
+    gap: 4px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+}
+
+.caatc-product-payments[data-design="icons"] .caatc-payment-icons__item img {
+    height: 16px;
+    max-width: min(54px, 100%);
+    border-radius: 2px;
+    background: #fff;
+}
+
+/* Fallback symbols keep the payment method name in the accessibility tree. */
+.caatc-product-payments[data-design="icons"] .caatc-payment-icons__item > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}

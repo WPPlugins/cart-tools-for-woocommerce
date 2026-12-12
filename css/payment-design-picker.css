@@ -1,0 +1,36 @@
+.caatc-payment-settings { max-width: 960px; }
+.caatc-payment-settings > label { font-weight: 600; }
+.caatc-payment-designs { margin: 24px 0 18px; }
+.caatc-payment-designs legend { padding: 0; font-size: 15px; font-weight: 600; }
+.caatc-payment-design-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 315px), 1fr));
+    gap: 12px;
+    margin-top: 12px;
+}
+.caatc-payment-design-choice {
+    position: relative;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    background: #fff;
+}
+.caatc-payment-design-choice:has(input:checked) {
+    border-color: var(--wp-admin-theme-color, #2271b1);
+    box-shadow: inset 0 0 0 1px var(--wp-admin-theme-color, #2271b1);
+}
+.caatc-payment-design-choice:focus-within {
+    outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+    outline-offset: 2px;
+}
+.caatc-payment-design-choice > input { position: relative; z-index: 1; }
+.caatc-payment-design-choice > label { font-weight: 600; }
+.caatc-payment-design-choice > label::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+    z-index: 1;
+}
+.caatc-payment-design-choice .caatc-payment-icons { margin-bottom: 0; }

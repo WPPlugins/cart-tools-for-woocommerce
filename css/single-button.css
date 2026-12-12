@@ -1,0 +1,44 @@
+/* Optional single-product button designs. The theme font is inherited.
+   Opt-in only. No effects on disabled/unavailable buttons or checkout payment buttons. */
+body:is(.caatc-button-leuchtturm, .caatc-button-welle, .caatc-button-plakette, .caatc-button-kompakt) :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled) {
+  --caatc-navy:#20323c;--caatc-deep:#203c48;--caatc-gold:#dfbd7c;
+  position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  width:auto;max-width:100%;min-height:52px;padding:13px 25px;
+  font-family:inherit!important;font-size:clamp(15px,1.65vw,18px);font-weight:750;
+  line-height:1.3;letter-spacing:.01em;text-align:center;text-decoration:none;
+  box-sizing:border-box;white-space:normal;cursor:pointer;
+  transition:background-color .18s ease,box-shadow .18s ease,transform .18s ease,border-color .18s ease;
+}
+body:is(.caatc-button-leuchtturm, .caatc-button-welle, .caatc-button-plakette, .caatc-button-kompakt) :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled):not(.custom_loading)::after {
+  content:'→';font-size:1.2em;line-height:1;display:inline-block;flex:0 0 auto;
+  transition:transform .18s ease;
+}
+body:is(.caatc-button-leuchtturm, .caatc-button-welle, .caatc-button-plakette, .caatc-button-kompakt) :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled):not(.custom_loading):hover::after {transform:translateX(4px)}
+body:is(.caatc-button-leuchtturm, .caatc-button-welle, .caatc-button-plakette, .caatc-button-kompakt) :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:focus-visible {outline:3px solid #b68c48;outline-offset:4px}
+/* Leuchtturm-Gold: tactile paper-and-brass CTA */
+body.caatc-button-leuchtturm :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled){
+  background:#dfbd7c!important;color:#172f3a!important;border:2px solid #c69c58!important;
+  border-radius:15px!important;box-shadow:0 4px 0 #ad844c,0 10px 22px rgba(32,50,60,.14)!important;
+}
+body.caatc-button-leuchtturm :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled):hover{background:#edce94!important;transform:translateY(-2px);box-shadow:0 6px 0 #ad844c,0 13px 26px rgba(32,50,60,.18)!important}
+body.caatc-button-leuchtturm :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled):active{transform:translateY(2px);box-shadow:0 1px 0 #ad844c!important}
+/* Küstenwelle: navy-and-sand, asymmetric coastline edges */
+body.caatc-button-welle :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled){
+  background:linear-gradient(115deg,#122e3b,#285665)!important;color:#fff9eb!important;border:2px solid #d9b77b!important;
+  border-radius:19px 7px 19px 7px!important;box-shadow:0 7px 20px rgba(18,46,59,.18)!important;
+}
+body.caatc-button-welle :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled):hover{background:linear-gradient(115deg,#1b4151,#347080)!important;transform:translateY(-2px);box-shadow:0 12px 24px rgba(18,46,59,.24)!important}
+/* Küstenschatz: outlined brass capsule, no colored text backdrop */
+body.caatc-button-plakette :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled){
+  background:#faf7ef!important;color:#20323c!important;border:2px solid #d2ab6f!important;
+  border-radius:999px!important;box-shadow:inset 0 0 0 3px #faf7ef,0 5px 15px rgba(32,50,60,.08)!important;
+}
+body.caatc-button-plakette :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled):hover{background:#f2e9d7!important;border-color:#b68c48!important;box-shadow:inset 0 0 0 3px #faf7ef,0 7px 20px rgba(32,50,60,.13)!important}
+/* Hafenkante: dense, unobtrusive CTA */
+body.caatc-button-kompakt :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled){
+  min-height:42px;padding:8px 15px;font-size:14px;background:#20323c!important;color:#fff9eb!important;
+  border:0!important;border-bottom:3px solid #dfbd7c!important;border-radius:6px!important;box-shadow:none!important;
+}
+body.caatc-button-kompakt :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled):hover{background:#2c5361!important;transform:translateY(-1px)}
+@media(max-width:480px){body:is(.caatc-button-leuchtturm, .caatc-button-welle, .caatc-button-plakette, .caatc-button-kompakt) :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button:not([hidden]):not(:disabled):not(.disabled){width:100%;min-height:48px}}
+@media(prefers-reduced-motion:reduce){body:is(.caatc-button-leuchtturm, .caatc-button-welle, .caatc-button-plakette, .caatc-button-kompakt) :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button{transition:none!important;transform:none!important}body:is(.caatc-button-leuchtturm, .caatc-button-welle, .caatc-button-plakette, .caatc-button-kompakt) :is(form.cart, form.wc-block-add-to-cart-with-options, form.wp-block-woocommerce-add-to-cart-with-options) .single_add_to_cart_button::after{transition:none!important}}
